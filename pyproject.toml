@@ -11,6 +11,11 @@ dependencies = [
     "mcp>=2.3.0",
 ]
 
+[project.urls]
+Homepage = "https://github.com/mr-kamran-ali/things-as-mcp"
+Repository = "https://github.com/mr-kamran-ali/things-as-mcp"
+Issues = "https://github.com/mr-kamran-ali/things-as-mcp/issues"
+
 [project.scripts]
 things-mcp = "things_mcp:main"
 
